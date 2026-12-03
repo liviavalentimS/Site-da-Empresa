@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VITA — moda para viver.">
+    <title>VITA — Loja Online</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="announcement">
+        Nova loja online · em construção · a primeira coleção está a caminho
+    </div>
+
+    <header>
+        <div class="nav">
+
+            <a class="brand" href="#inicio">
+                <svg class="brand-symbol" viewBox="0 0 100 100" aria-hidden="true">
+                    <path d="M12 24 L45 70 L83 24 L72 24 L45 57 L23 24 Z" fill="#15131A"/>
+                    <path d="M8 61 C25 94 75 88 94 43" fill="none" stroke="#2B2BFF" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M77 13 L80 5 L83 13 L91 16 L83 19 L80 27 L77 19 L69 16 Z" fill="#15131A"/>
+                </svg>
+
+                <span class="brand-name">VITA</span>
+            </a>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#feminino">Feminino</a>
+                <a href="#masculino">Masculino</a>
+                <a href="#new-in">New in</a>
+                <a href="#sobre">Sobre a VITA</a>
+                <a href="#atendimento">Atendimento</a>
+            </nav>
+
+            <button class="cart-button" onclick="openCart()">
+                Sacola <span id="cart-count">0</span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <span class="sticker">fashion / identity / expression</span>
+
+            <h1>SEU ESTILO.<br><span class="line-two">SUA VIBE.</span></h1>
+
+            <div class="hero-row">
+
+                <div class="hero-copy">
+                    <p>
+                        Uma nova forma de expressar quem você é.
+                        A VITA está chegando com moda para diferentes
+                        estilos e momentos.
+                    </p>
+
+                    <a class="primary-button" href="#areas">
+                        Explorar a VITA
+                    </a>
+                </div>
+
+                <div class="hero-art">
+                    <svg class="hero-mark" viewBox="0 0 300 300" aria-hidden="true">
+                        <path d="M42 62 L133 203 L260 62 L226 62 L135 166 L76 62 Z" fill="#15131A"/>
+                        <path d="M25 175 C62 285 220 262 279 105" fill="none" stroke="#2B2BFF" stroke-width="16" stroke-linecap="round"/>
+                        <path d="M239 32 L248 9 L257 32 L280 41 L257 50 L248 73 L239 50 L216 41 Z" fill="#FFD84D" stroke="#15131A" stroke-width="5" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="marquee-wrap" aria-hidden="true">
+            <div class="marquee">
+                <div class="marquee-track">
+                    <div class="marquee-group">
+                        <span>Seu estilo</span><span>Sua vibe</span><span>Moda para viver</span><span>Uma identidade, muitos estilos</span>
+                    </div>
+                    <div class="marquee-group">
+                        <span>Seu estilo</span><span>Sua vibe</span><span>Moda para viver</span><span>Uma identidade, muitos estilos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="gender-split" id="areas">
+
+            <a class="gender-tile tile-fem" href="#feminino">
+                <span class="tile-title">Feminino</span>
+                <span class="tile-text">Peças, acessórios e tudo que faz parte do seu look.</span>
+                <span class="tile-link">Ver peças</span>
+            </a>
+
+            <a class="gender-tile tile-masc" href="#masculino">
+                <span class="tile-title">Masculino</span>
+                <span class="tile-text">Básicos que combinam entre si e o boné que fecha o visual.</span>
+                <span class="tile-link">Ver peças</span>
+            </a>
+
+        </section>
+
+        <section class="section" id="feminino">
+
+            <div class="section-heading">
+                <h2>FEMININO</h2>
+                <p>prévia da loja</p>
+            </div>
+
+            <div class="products" id="list-feminino"></div>
+
+        </section>
+
+        <section class="section section-alt" id="masculino">
+
+            <div class="section-heading">
+                <h2>MASCULINO</h2>
+                <p>prévia da loja</p>
+            </div>
+
+            <div class="products" id="list-masculino"></div>
+
+            <p class="unisex-note">
+                Gostou de algo da outra área? Veste quem quiser.
+            </p>
+
+        </section>
+
+        <section class="section" id="new-in">
+
+            <div class="section-heading">
+                <h2>NEW IN</h2>
+                <p>novidades em breve</p>
+            </div>
+
+            <p class="new-text">
+                Estamos preparando a primeira seleção de peças da VITA.
+                Em breve, este espaço vai mostrar os lançamentos da loja.
+            </p>
+
+        </section>
+
+        <section class="about" id="sobre">
+
+            <div class="about-intro">
+
+                <h2>SOBRE<br>A VITA</h2>
+
+                <p class="about-lead">
+                    VITA quer dizer vida, em latim. E a ideia é essa:
+                    roupa pra viver, não pra ficar guardada esperando
+                    uma ocasião especial.
+                </p>
+
+                <p>
+                    A VITA nasce da ideia de que estilo é expressão.
+                    Uma marca feita para acompanhar pessoas, fases e
+                    diferentes maneiras de viver a moda — sem rótulos
+                    e sem regras sobre quem você deve ser.
+                </p>
+
+            </div>
+
+            <div class="about-points">
+
+                <article>
+                    <h3>Hoje é um, amanhã é outro</h3>
+                    <p>
+                        Seu estilo muda com a fase, o humor e o lugar.
+                        Tudo bem. A VITA foi pensada para acompanhar essa
+                        mudança, não para te encaixar em uma caixinha.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>A etiqueta não manda em você</h3>
+                    <p>
+                        Temos área feminina e masculina só para facilitar a
+                        busca. Mas ninguém te impede de olhar a outra: você
+                        veste o que combinar com você.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Feita para usar de verdade</h3>
+                    <p>
+                        Básicos que combinam entre si, modelagens confortáveis
+                        e acessórios que fecham o look. Peça boa é aquela
+                        que você repete.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Estamos só começando</h3>
+                    <p>
+                        A loja ainda está em construção e a primeira coleção
+                        está sendo preparada. Segue a gente nas redes para
+                        ver tudo em primeira mão.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="contact" id="atendimento">
+
+            <div class="contact-main">
+
+                <h2>ATENDIMENTO</h2>
+
+                <p>
+                    Dúvida sobre uma peça, a loja ou a primeira coleção?
+                    Fala com a gente pelo telefone ou pelas redes. Em breve,
+                    aqui também vão ficar as informações de entrega, trocas
+                    e devoluções.
+                </p>
+
+                <p class="contact-phone">
+                    <span>Telefone</span>
+                    <a href="tel:+5511900000000">(11) 90000-0000</a>
+                </p>
+
+                <div class="socials">
+                    <a href="https://www.instagram.com/vita.oficial" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/@vita.oficial" target="_blank" rel="noopener">TikTok</a>
+                    <a href="https://www.facebook.com/vita.oficial" target="_blank" rel="noopener">Facebook</a>
+                </div>
+
+                <p class="handle">@vita.oficial nas três redes</p>
+
+            </div>
+
+            <div class="contact-brand">
+                <h2>VITA</h2>
+
+                <p>
+                    Moda para viver.<br>
+                    Uma identidade. Muitos estilos.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>© <span id="year"></span> VITA · todos os direitos reservados</span>
+        <span>Moda para viver.</span>
+    </footer>
+
+    <div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+    <aside class="cart-panel" id="cart-panel">
+
+        <div class="cart-top">
+
+            <h2>Sua sacola</h2>
+
+            <button class="close-cart" onclick="closeCart()" aria-label="Fechar sacola">×</button>
+
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <p>Sua sacola está vazia.</p>
+        </div>
+
+        <div class="cart-bottom">
+
+            <div class="total">
+                <span>Subtotal</span>
+                <span id="cart-total">R$ 0,00</span>
+            </div>
+
+            <button class="checkout" onclick="checkout()">
+                Continuar
+            </button>
+
+            <p class="notice">
+                Esta é uma prévia demonstrativa. O pagamento,
+                o frete e os pedidos reais ainda precisam ser
+                configurados antes do lançamento.
+            </p>
+
+        </div>
+
+    </aside>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
